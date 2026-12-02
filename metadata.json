@@ -1,0 +1,6 @@
+{
+  "name": "Guruvexa AI File Export",
+  "description": "Download and copy updated Flutter main.dart and Firestore security rules for Guruvexa AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
